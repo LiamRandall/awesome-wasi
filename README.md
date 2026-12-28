@@ -38,6 +38,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 - [wasm2cil](https://github.com/ericsink/wasm2cil)
 - [WAVM](https://github.com/WAVM/WAVM)
 - [wasm3](https://github.com/wasm3/wasm3)
+- [CNCF wasmCloud](https://github.com/wasmCloud/wasmCloud)
 
 ## Utilities
 - [WASA - WASI layer interface for AssemblyScript](https://github.com/jedisct1/wasa)
